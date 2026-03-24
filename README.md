@@ -1,4 +1,4 @@
-# ORCHID-RANKER SAC'26 Artifact (Anonymous)
+# ORCHID-RANKER SAC'26 Artifact
 
 This repository packages the supplementary materials promised in the
 SAC'26 submission:
